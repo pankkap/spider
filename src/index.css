@@ -68,12 +68,14 @@
 html, body {
   background-color: var(--background);
   background-image: 
-    linear-gradient(rgba(var(--bg-rgb), 0.96), rgba(var(--bg-rgb), 0.96)),
+    linear-gradient(rgba(var(--bg-rgb), 0.55), rgba(var(--bg-rgb), 0.55)),
+    url('./assets/bg-texture.png'),
     radial-gradient(ellipse at 50% -20%, rgba(2, 132, 199, 0.15), transparent 75%),
     radial-gradient(circle at 10% 80%, rgba(255, 92, 0, 0.04), transparent 45%);
-  background-size: cover;
+  background-size: auto, 512px 512px, cover, cover;
+  background-repeat: no-repeat, repeat, no-repeat, no-repeat;
   background-attachment: fixed;
-  background-position: center;
+  background-position: center, top left, center, center;
   color: var(--foreground);
   font-family: var(--font-sans);
   font-size: 16px;

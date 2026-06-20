@@ -49,9 +49,6 @@ export default function Navbar() {
       <header className="navbar-header">
         <div className="container">
           <div className="navbar-container" onClick={handleNavbarClick}>
-            {/* Left spacer for centering nav-links */}
-            <div className="navbar-spacer"></div>
-
             {/* Navigation Links */}
             <nav>
             <ul className="nav-links">

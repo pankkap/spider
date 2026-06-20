@@ -22,8 +22,9 @@
 
 .navbar-container {
   display: flex;
-  justify-content: space-between;
+  justify-content: center;
   align-items: center;
+  gap: 40px; /* Elegant gap between menu links and payment button */
   width: 100%;
   background: rgba(255, 255, 255, 0.85);
   backdrop-filter: blur(18px);
@@ -36,18 +37,14 @@
   transition: all var(--transition-normal);
 }
 
-.navbar-spacer {
-  flex: 1;
-}
-
 .navbar-container nav {
-  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
 }
 
 .navbar-ctas {
-  flex: 1;
   display: flex;
-  justify-content: flex-end;
+  align-items: center;
 }
 
 .logo-block {
