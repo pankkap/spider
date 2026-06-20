@@ -1,0 +1,11 @@
+/* App.css - Custom Styles for SPIDER Hub Layout */
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+  padding-bottom: 80px;
+}
