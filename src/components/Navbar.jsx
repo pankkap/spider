@@ -31,17 +31,17 @@ export default function Navbar() {
       {/* Top Brand Banner */}
       <div className="top-brand-banner">
         <div className="container top-banner-container">
-          <Link to="/" className="top-banner-logo-link">
+          <Link to="/" className="top-banner-content-link">
             <img src={spiderLogo} alt="SPIDER Logo" className="top-banner-logo" />
+            <div className="top-banner-text-block">
+              <div className="top-banner-title">
+                Society for Promotion of Industrial Development and
+              </div>
+              <div className="top-banner-subtitle">
+                Engineering Research
+              </div>
+            </div>
           </Link>
-          <div className="top-banner-text-block">
-            <div className="top-banner-title">
-              Society for Promotion of Industrial Development and
-            </div>
-            <div className="top-banner-subtitle">
-              Engineering Research
-            </div>
-          </div>
         </div>
       </div>
 

@@ -212,16 +212,35 @@
   width: 100%;
 }
 
-.top-banner-logo-link {
+.top-banner-content-link {
   display: flex;
   align-items: center;
-  flex-shrink: 0;
+  justify-content: center;
+  gap: 24px;
+  width: 100%;
+  text-decoration: none;
+}
+
+.top-banner-content-link:hover {
+  text-decoration: none;
+}
+
+.top-banner-content-link:hover .top-banner-title,
+.top-banner-content-link:hover .top-banner-subtitle {
+  color: #3b3a82 !important; /* Retain academic branding purple-blue color */
+  opacity: 0.8; /* Premium visual hover feedback */
 }
 
 .top-banner-logo {
   height: 64px;
   width: auto;
   object-fit: contain;
+  flex-shrink: 0;
+  transition: transform var(--transition-normal);
+}
+
+.top-banner-content-link:hover .top-banner-logo {
+  transform: scale(1.03); /* Subtle interactive logo magnification */
 }
 
 .top-banner-text-block {
@@ -238,6 +257,7 @@
   font-weight: 700;
   color: #3b3a82; /* Deep purple/blue */
   line-height: 1.25;
+  transition: color var(--transition-fast), opacity var(--transition-fast);
 }
 
 .top-banner-subtitle {
@@ -246,6 +266,7 @@
   font-weight: 700;
   color: #3b3a82; /* Deep purple/blue */
   line-height: 1.25;
+  transition: color var(--transition-fast), opacity var(--transition-fast);
 }
 
 @media (max-width: 768px) {
@@ -258,7 +279,7 @@
   .top-banner-logo {
     height: 46px;
   }
-  .top-banner-container {
+  .top-banner-content-link {
     gap: 12px;
   }
 }
